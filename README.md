@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/pypi/pyversions/quickpub.svg)](https://pypi.org/project/quickpub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-Requires **Python 3.11+** (CI-tested on **3.11–3.13**).
+Requires **Python 3.11.5+** (CI-tested on **3.11–3.13**).
 
 ## Why QuickPub?
 
