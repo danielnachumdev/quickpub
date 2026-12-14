@@ -18,7 +18,7 @@ keywords = []
 license = { "file" = "./LICENSE" }
 description = "A local CI/CD simulation tool that runs quality checks, tests, and validations locally before publishing Python packages, ensuring higher build pass rates and faster feedback loops"
 readme = {file = "./README.md", content-type = "text/markdown"}
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 classifiers = [
 	"Development Status :: 5 - Production/Stable",
 	"Environment :: Console",
@@ -75,6 +75,7 @@ constraint-dependencies = [
     "pygments>=2.20.0",
     "requests>=2.33.0",
     "setuptools>=84.1.0",
+    "soupsieve>=4.0.0",
     "urllib3>=2.8.0",
     "wheel>=0.46.2",
 ]

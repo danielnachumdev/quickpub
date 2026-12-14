@@ -11,7 +11,7 @@ Implementation guide for coding agents changing **quickpub**. Product pitch and 
 | What is this? | Python package for **local pre-publish CI/CD** (enforcers, QA, build, upload) |
 | Importable code | `quickpub/` |
 | Toolchain | [uv](https://docs.astral.sh/uv/) + `pyproject.toml` / `uv.lock` |
-| Python | `>=3.11` (CI matrix **3.11, 3.12, 3.13**) |
+| Python | `>=3.11.5` (CI matrix **3.11, 3.12, 3.13**) |
 | Tests | `tests/` — pytest + coverage (`fail_under` **50** in `pyproject.toml`); **never delete** |
 | Secrets | Never commit `.pypirc`, API keys, tokens |
 
